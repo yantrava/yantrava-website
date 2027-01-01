@@ -76,7 +76,7 @@ export function ContactFooter() {
             <p className="text-xs">
               © {site.year} {site.legalName}
             </p>
-            <p className="text-xs">{site.registration}</p>
+            <p className="text-xs">{site.address}</p>
           </div>
         </div>
       </div>
