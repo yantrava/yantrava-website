@@ -70,22 +70,20 @@ export function ContactFooter() {
                   {item.label}
                 </a>
               ))}
-            </nav>
-          </div>
-
-          <div className="mt-16 flex flex-col justify-between gap-2 text-bone-faint md:flex-row">
-            <p className="text-xs">
-              © {site.year} {site.legalName}
-            </p>
-            <p className="flex flex-wrap gap-x-4 gap-y-1 text-xs">
-              <span>{site.address}</span>
               <Link
                 href="/legal"
-                className="transition-colors hover:text-bone"
+                className="text-sm text-bone-dim transition-colors hover:text-bone"
               >
                 Legal
               </Link>
+            </nav>
+          </div>
+
+          <div className="mt-16 flex flex-col gap-2 text-bone-faint">
+            <p className="text-xs">
+              © {site.year} {site.legalName}
             </p>
+            <p className="text-xs">{site.address}</p>
           </div>
         </div>
       </div>
