@@ -5,7 +5,7 @@ import { MotionProvider } from "@/components/providers/motion-provider";
 import { SmoothScroll } from "@/components/providers/smooth-scroll";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
-import { founders } from "@/lib/site";
+import { founders, site } from "@/lib/site";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
     "CardioGuard",
     "India",
   ],
-  authors: [{ name: "Yantrava Labs Private Limited" }],
+  authors: [{ name: site.legalName }],
   openGraph: {
     type: "website",
     url: SITE_URL,
@@ -82,7 +82,7 @@ const orgJsonLd = {
   "@context": "https://schema.org",
   "@type": "Organization",
   name: "Yantrava Labs",
-  legalName: "Yantrava Labs Private Limited",
+  legalName: site.legalName,
   url: SITE_URL,
   image: `${SITE_URL}/opengraph-image`,
   description:

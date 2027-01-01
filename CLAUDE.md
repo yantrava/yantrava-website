@@ -2,7 +2,7 @@
 
 # CLAUDE.md — yantrava-website
 
-Marketing website for **Yantrava Labs Private Limited**. This file layers on top of the
+Marketing website for **Yantrava Labs Limited** (UK). This file layers on top of the
 holdco umbrella context (`~/Yantrava/CLAUDE.md`) and the global rules in `~/.claude/`.
 
 ## What this site is
