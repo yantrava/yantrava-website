@@ -12,6 +12,8 @@
 export const site = {
   name: "Yantrava Labs",
   legalName: "Yantrava Labs Limited",
+  companyNumber: "17650874",
+  registeredIn: "England and Wales",
   address: "128 City Road, London, EC1V 2NX",
   tagline: "Building software that earns trust.",
   email: "support@yantrava.com",

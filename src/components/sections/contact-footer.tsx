@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { contact, nav, site } from "@/lib/site";
 import { FadeUp } from "@/components/ui/fade-up";
 import { Magnetic } from "@/components/ui/magnetic";
@@ -76,7 +77,15 @@ export function ContactFooter() {
             <p className="text-xs">
               © {site.year} {site.legalName}
             </p>
-            <p className="text-xs">{site.address}</p>
+            <p className="flex flex-wrap gap-x-4 gap-y-1 text-xs">
+              <span>{site.address}</span>
+              <Link
+                href="/legal"
+                className="transition-colors hover:text-bone"
+              >
+                Legal
+              </Link>
+            </p>
           </div>
         </div>
       </div>
