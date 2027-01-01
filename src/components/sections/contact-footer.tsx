@@ -58,6 +58,12 @@ export function ContactFooter() {
               <p className="mt-5 max-w-[34ch] text-base leading-relaxed text-bone-dim">
                 {site.tagline}
               </p>
+              <div className="mt-5 flex flex-col gap-1.5 text-xs text-bone-faint">
+                <p>
+                  © {site.year} {site.legalName}
+                </p>
+                <p>{site.address}</p>
+              </div>
             </div>
 
             <nav aria-label="Footer" className="flex flex-col gap-3">
@@ -77,13 +83,6 @@ export function ContactFooter() {
                 Legal
               </Link>
             </nav>
-          </div>
-
-          <div className="mt-16 flex flex-col gap-2 text-bone-faint">
-            <p className="text-xs">
-              © {site.year} {site.legalName}
-            </p>
-            <p className="text-xs">{site.address}</p>
           </div>
         </div>
       </div>
